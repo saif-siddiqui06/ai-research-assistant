@@ -1,0 +1,3 @@
+[tool.pytest.ini_options]
+# Using synchronous test runners with asyncio.run() for compatibility
+# with the installed pytest-asyncio version.
