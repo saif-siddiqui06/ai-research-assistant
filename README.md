@@ -2,6 +2,17 @@
 
 An autonomous, production-oriented AI research platform orchestrating automated literature investigation, multi-source web retrieval, citation-grounded synthesis, and structural validation using **LangChain**, **LangGraph**, **FastAPI**, and **Streamlit**.
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0.3-1C3C3C?logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-StateGraph-1C3C3C?logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-412991?logo=openai&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-72%20passing-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
+> 📖 **New here?** Read the full [Detailed Project Explanation](docs/PROJECT_EXPLANATION.md) for a walkthrough of the architecture, the LangGraph workflow, the request lifecycle, and the design decisions.
+
 ---
 
 ## 🌟 Key Features
@@ -18,6 +29,11 @@ An autonomous, production-oriented AI research platform orchestrating automated 
 ---
 
 ## 🏗️ System Architecture
+
+![System Architecture](docs/architecture.png)
+
+<details>
+<summary>Mermaid version of the diagram</summary>
 
 ```mermaid
 flowchart TD
@@ -48,6 +64,8 @@ flowchart TD
     N3 <-->|"Tavily Search API"| TAV["Web Search"]
     N1 & N2 & N4 & N5 & N6 & N7 <-->|"OpenAI GPT-4o-mini"| OAI["LLM Service"]
 ```
+
+</details>
 
 ---
 
@@ -100,6 +118,9 @@ ai-research-assistant/
 │   ├── test_phase3.py          # LangGraph nodes, edges, & workflow tests
 │   ├── test_phase4.py          # FastAPI endpoints & database CRUD tests
 │   └── test_integration.py     # All 7 Section 9 required edge cases
+├── docs/
+│   ├── architecture.png        # System architecture diagram
+│   └── PROJECT_EXPLANATION.md  # Detailed project walkthrough
 ├── Dockerfile                  # Production container definition
 ├── docker-compose.yml          # Backend & Frontend multi-container orchestration
 ├── requirements.txt            # Python dependencies
@@ -120,7 +141,7 @@ ai-research-assistant/
 ### 2. Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/saif-siddiqui06/ai-research-assistant.git
 cd ai-research-assistant
 
 # Create and activate virtual environment
